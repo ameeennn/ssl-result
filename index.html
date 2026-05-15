@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirecting...</title>
+    <!-- 1. Meta Refresh: Redirects after 0 seconds -->
+    <meta http-equiv="refresh" content="0; url=https://your-target-url.com">
+    
+    <script>
+        // 2. JavaScript Fallback: Executes if the browser supports JS
+        window.location.href = "https://your-target-url.com";
+    </script>
+</head>
+<body>
+    <!-- 3. Manual Fallback: Shown if both above methods fail -->
+    <p>If you are not redirected automatically, follow this 
+       <a href="https://your-target-url.com">link to our new site</a>.
+    </p>
+</body>
+</html>
